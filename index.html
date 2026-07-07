@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detector de Fake News - Flashcards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Fato ou Fake? 🤔</h1>
+        <p>Clique no card para descobrir a verdade por trás das notícias!</p>
+    </header>
+
+    <main class="container">
+        <div class="flashcard" onclick="virarCard(this)">
+            <div class="card-inner">
+                <div class="card-front">
+                    <span class="badge fake">BOATO ❌</span>
+                    <p class="noticia">"Cientistas comprovam que comer chocolate antes de dormir elimina 100% das calorias do dia."</p>
+                    <small>Clique para checar</small>
+                </div>
+                <div class="card-back">
+                    <span class="badge fato">FATO  </span>
+                    <p class="noticia">**Falso!** O chocolate contém açúcar e gordura. Embora traga benefícios se consumido com moderação, ele não queima calorias.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flashcard" onclick="virarCard(this)">
+            <div class="card-inner">
+                <div class="card-front">
+                    <span class="badge fake">BOATO ❌</span>
+                    <p class="noticia">"Novo decreto proíbe o uso de celulares em todo o território nacional a partir do próximo mês."</p>
+                    <small>Clique para checar</small>
+                </div>
+                <div class="card-back">
+                    <span class="badge fato">FATO  </span>
+                    <p class="noticia">**Falso!** Não existe nenhum decreto desse tipo. A notícia surgiu de um site satírico tirado de contexto.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
